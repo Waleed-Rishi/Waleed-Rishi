@@ -1,17 +1,15 @@
 <p align="center">
-  <img src="./header.svg" width="100%" alt="Animated neural network banner" />
+  <img src="https://raw.githubusercontent.com/Waleed-Rishi/Waleed-Rishi/main/header.svg" width="100%" alt="Animated night landscape banner" />
+</p>
+<h1 align="center">Hi, I'm Waleed 👋</h1>
+ 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7C3AED&center=true&vCenter=true&width=900&lines=AI+Specialist;Machine+Learning+%26+Deep+Learning;Computer+Vision;Workflow+Automation+with+n8n;Data+Analytics" alt="Typing SVG" />
 </p>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=7C3AED&center=true&vCenter=true&width=650&lines=AI+Specialist;Machine+Learning+%26+Deep+Learning;Computer+Vision;Workflow+Automation+with+n8n;Data+Analytics" alt="Typing SVG" />
+  Interested in building practical AI solutions, developing machine learning models,<br>and transforming data into meaningful insights.
 </p>
-# Hi, I'm Waleed 👋
- 
-**AI Specialist | Machine Learning | Data Analytics**
- 
-Interested in building practical AI solutions, developing machine learning models, and transforming data into meaningful insights.
- 
----
- 
+<hr>
 ## 🧠 About Me
  
 - 🤖 Interested in Artificial Intelligence and Machine Learning.

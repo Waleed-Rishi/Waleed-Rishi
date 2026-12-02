@@ -1,5 +1,8 @@
-![Header](https://capsule-render.vercel.app/api?type=venom&height=200&color=0:0F172A,50:1D4ED8,100:7C3AED&text=Waleed%20AlRishi&fontColor=FFFFFF&fontSize=48&fontAlignY=55&desc=AI%20%7C%20Machine%20Learning%20%7C%20Data%20Analytics&descAlignY=75&descSize=17)
+![Header](https://capsule-render.vercel.app/api?type=waving&height=300&color=0:0F172A,50:1D4ED8,100:7C3AED&animation=twinkling)
  
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=7C3AED&center=true&vCenter=true&width=650&lines=AI+Specialist;Machine+Learning+%26+Deep+Learning;Computer+Vision;Workflow+Automation+with+n8n;Data+Analytics" alt="Typing SVG" />
+</p>
 # Hi, I'm Waleed 👋
  
 **AI Specialist | Machine Learning | Data Analytics**
@@ -14,6 +17,7 @@ Interested in building practical AI solutions, developing machine learning model
 - 📊 Passionate about Data Analysis and Data Visualization.
 - 🔬 Exploring Deep Learning and Computer Vision.
 - 💻 Building practical projects using Python and AI tools.
+- ⚙️ Experienced in workflow automation with n8n.
 - 🎓 B.S. in Artificial Intelligence, University of Jeddah (2025).
 - 🏭 Built Power BI production dashboards during co-op training at UNITED (SABIC).
 ---
@@ -37,6 +41,7 @@ Interested in building practical AI solutions, developing machine learning model
 **Tools & Platforms**
  
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -73,15 +78,6 @@ An image restoration system that recovers damaged image regions using filtering 
 - Python and OpenCV.
 - Image processing techniques.
 [View Repository](https://github.com/Waleed-Rishi/Restoration-image)
- 
----
- 
-## 📊 GitHub Statistics
- 
-![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Waleed-Rishi&theme=tokyonight)
-![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Waleed-Rishi&theme=tokyonight)
- 
-![GitHub Streak](https://streak-stats.demolab.com?user=Waleed-Rishi&theme=tokyonight&hide_border=true)
  
 ---
  

@@ -10,6 +10,7 @@
   Interested in building practical AI solutions, developing machine learning models,<br>and transforming data into meaningful insights.
 </p>
 <hr>
+
 ## 🧠 About Me
  
 - 🤖 Interested in Artificial Intelligence and Machine Learning.

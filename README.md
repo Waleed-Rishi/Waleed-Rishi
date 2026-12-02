@@ -1,1 +1,88 @@
-<h1 align="center">Hi 👋, I'm Waleed AlRishi</h1> <h3 align="center">AI/ML Engineer | Computer Vision & Data Analytics</h3> <p align="center"> <img src="https://komarev.com/ghpvc/?username=Waleed-Rishi&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" /> </p> <hr> <h3>🧠 About Me</h3> <ul> <li>🎓 <b>B.S. in Artificial Intelligence</b>, University of Jeddah (2025)</li> <li>🤖 I build end-to-end machine learning solutions, covering data collection and EDA, model training, tuning, and deployment</li> <li>👁️ I focus on <b>Computer Vision</b> with YOLOv8, MediaPipe, OpenCV, and CNNs</li> <li>🏭 Built Power BI production dashboards during co-op training at <b>UNITED (SABIC)</b></li> <li>🏆 My graduation project won <b>Best Entrepreneurial Project</b> at the University of Jeddah</li> <li>📍 Riyadh, Saudi Arabia, open to relocation</li> <li>🌐 Languages: Arabic, English, Chinese (basic)</li> </ul> <hr> <h3>🚀 Featured Projects</h3> <table> <tr><th>Project</th><th>Description</th><th>Tech</th></tr> <tr> <td><a href="https://github.com/Waleed-Rishi/Monitoring-Virtual-Classroom-In-E-learning-Environment-Using-Artificial-Intelligence"><b>Virtual Classroom Monitoring with AI</b></a></td> <td>🏆 Award-winning real-time system that detects student presence and engagement in e-learning</td> <td>YOLOv8 · MediaPipe · CNN</td> </tr> <tr> <td><a href="https://github.com/Waleed-Rishi/Medical-Appointment-No-Show-Analysis"><b>Medical Appointment No-Show Analysis</b></a></td> <td>ML model and EDA predicting patient no-shows from 100K+ records</td> <td>Pandas · NumPy · Seaborn</td> </tr> <tr> <td><a href="https://github.com/Waleed-Rishi/Restoration-image"><b>Photo Restoration</b></a></td> <td>Restores damaged images with filtering and automated enhancement</td> <td>OpenCV · Image Processing</td> </tr> </table> <hr> <h3>🛠️ Tech Stack</h3> <p> <img src="https://skillicons.dev/icons?i=python,c,tensorflow,pytorch,opencv,aws,github&theme=light" /> </p> <p> <b>ML & DL:</b> CNNs · Model Training · Hyperparameter Tuning · Regularization · NLP<br> <b>Computer Vision:</b> YOLOv8 · OpenCV · MediaPipe · Image Processing<br> <b>Data & Analytics:</b> EDA · Pandas · NumPy · Matplotlib · Seaborn · Power BI · Tableau </p> <hr> <h3>📜 Certifications</h3> <ul> <li>Improving Deep Neural Networks (<b>DeepLearning.AI</b>)</li> <li>AWS Educate Machine Learning Foundations (<b>AWS</b>)</li> <li>Data Analyst Nanodegree (<b>Udacity</b>)</li> <li>AWS AI Practitioner Challenge (<b>Udacity</b>)</li> <li>Introducing Generative AI with AWS (<b>Udacity</b>)</li> <li>Python for Computer Vision with OpenCV & Deep Learning (<b>Udemy</b>)</li> <li>Python for Data Science & Machine Learning Bootcamp (<b>Udemy</b>)</li> </ul> <hr> <h3>📊 GitHub Stats</h3> <p align="center"> <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Waleed-Rishi&theme=default" /> <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Waleed-Rishi&theme=default" /> </p> <p align="center"> <img src="https://streak-stats.demolab.com/?user=Waleed-Rishi&hide_border=true" /> </p> <hr> <h3>📫 Connect With Me</h3> <p> <a href="https://www.linkedin.com/in/waleed-alrishi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> <a href="mailto:waleed.alrishi@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a> </p>
+
+![Header](https://capsule-render.vercel.app/api?type=venom&height=200&color=0:0F172A,50:1D4ED8,100:7C3AED&text=Waleed%20AlRishi&fontColor=FFFFFF&fontSize=48&fontAlignY=55&desc=AI%20%7C%20Machine%20Learning%20%7C%20Data%20Analytics&descAlignY=75&descSize=17)
+
+# Hi, I'm Waleed 👋
+
+**AI Specialist | Machine Learning | Data Analytics**
+
+Interested in building practical AI solutions, developing machine learning models, and transforming data into meaningful insights.
+
+---
+
+## 🧠 About Me
+
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 📊 Passionate about Data Analysis and Data Visualization.
+- 🔬 Exploring Deep Learning and Computer Vision.
+- 💻 Building practical projects using Python and AI tools.
+- 🎓 University of Jeddah Graduate.
+
+---
+
+## 🛠️ Tech Stack
+
+**Programming & Data Analysis**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+**AI & Machine Learning**
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge&logo=ultralytics&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white)
+
+**Tools & Platforms**
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+### 🎓 AI-Based Student Engagement Monitoring
+
+An AI-powered system designed to monitor student engagement and detect distractions in virtual classrooms.
+
+- YOLOv8 for person, face, and object detection.
+- MediaPipe for facial and behavioral analysis.
+- CNN-based classification.
+- Achieved 94% accuracy.
+- 🏆 **1st Place – Best Graduation Project**, University of Jeddah.
+
+### 📊 Medical Appointment No-Show Analysis
+
+An exploratory data analysis project focused on understanding missed medical appointments.
+
+- Data cleaning and preprocessing.
+- Exploratory Data Analysis (EDA).
+- Python and Pandas.
+- Identifying patterns and meaningful insights.
+
+[View Repository](https://github.com/Waleed-Rishi/Medical-Appointment-No-Show-Analysis)
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Waleed-Rishi&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Waleed-Rishi&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Waleed-Rishi&theme=tokyonight&hide_border=true)
+
+---
+
+## 🌐 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Waleed-Rishi)
+
+---
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:1D4ED8,100:7C3AED&height=100&section=footer)

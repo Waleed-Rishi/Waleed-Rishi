@@ -1,5 +1,6 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&height=300&color=0:0F172A,50:1D4ED8,100:7C3AED&animation=twinkling)
- 
+<p align="center">
+  <img src="./header.svg" width="100%" alt="Animated neural network banner" />
+</p>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=7C3AED&center=true&vCenter=true&width=650&lines=AI+Specialist;Machine+Learning+%26+Deep+Learning;Computer+Vision;Workflow+Automation+with+n8n;Data+Analytics" alt="Typing SVG" />
 </p>
